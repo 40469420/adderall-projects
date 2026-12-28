@@ -108,7 +108,7 @@
   async function loadReleases(panel) {
     const feed = document.querySelector("#release-feed");
     const status = document.querySelector("#release-status");
-    const cacheKey = "machixo-project-releases-v1";
+    const cacheKey = "machixo-project-releases-v2";
     const repos = JSON.parse(panel.dataset.releaseRepos);
     const owner = "40469420";
     const allowed = new Map(repos.map(x => [x.repo, x.name]));
