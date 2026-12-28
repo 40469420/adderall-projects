@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Compare standard Apex Legends sensitivities with custom Advanced Look Controls."><meta name="color-scheme" content="dark"><title>ALC Aimshift · Machixo</title><link rel="stylesheet" href="../../style.css"><script defer src="../../main.js"></script></head><body><header><div class="bar"><a class="brand" href="../../index.html"><span class="mark">M</span><span>Machixo<small>Projects</small></span></a><nav class="toplinks" aria-label="Main navigation"><a class="active" href="../../index.html">Projects</a><a href="https://github.com/40469420/">GitHub ↗</a><a href="https://adderall.pro">adderall.pro ↗</a></nav></div></header><main class="shell"><a class="crumb" href="../../index.html">← All projects</a><section class="detail-head"><span class="category">Controller tools · Browser-based calculator</span><h1>ALC Aimshift</h1><p>Compare standard Apex Legends sensitivities with custom Advanced Look Controls.</p></section><div class="cover hero-cover"><img src="https://stick.adderall.pro/assets/desktop-D4vtufOs.webp" alt="ALC Aimshift preview"><video muted loop playsinline preload="none" poster="https://stick.adderall.pro/assets/desktop-D4vtufOs.webp" data-preview="https://stick.adderall.pro/assets/desktop-DQeNmZqB.mp4" aria-label="ALC Aimshift animated preview"></video><span class="preview-label">Animated preview</span></div><button class="quiet" type="button" id="motion-toggle" aria-pressed="false" style="margin-bottom:20px">Pause preview</button><div class="detail-layout"><article class="doc"><div class="doc-title"><h2>Documentation</h2><a href="https://github.com/40469420/ALC-Aimshift#readme">Original README ↗</a></div><div class="markdown"><h1 id="aimshift">Aimshift</h1>
+<p>Aimshift compares Apex Legends controller presets with custom Advanced Look Controls (ALC). Start with a standard sensitivity, adjust individual sliders, and see how your base speed, stick response, and full-stick acceleration change.</p>
+<h2 id="run-locally">Run locally</h2>
+<p>Open <code>index.html</code> in a browser. The calculator runs entirely in the browser and has no build step or runtime dependencies. It does not read or change Apex files.</p>
+<h2 id="try-43.1">Try 4–3.1</h2>
+<ol>
+<li>Select hipfire <strong>4</strong>, ADS <strong>3</strong>, <strong>Classic</strong>, and <strong>Small</strong> deadzone. Click <strong>Load preset</strong>.</li>
+<li>Press <strong>+</strong> next to ADS once. The reference stays at 4–3. ADS yaw moves from 110 to 114 and pitch from 75 to 75.5. Both extra speeds drop from 30 to 27.</li>
+<li>Adjust any slider or enter a number. Click the difference beside a setting to restore that value. <strong>Reset changes</strong> restores the entire reference.</li>
+<li>Switch between yaw and pitch, then compare <strong>Stick input</strong> and <strong>Full-stick ramp</strong>. Use <strong>Copy settings</strong> for a text summary.</li>
+</ol>
+<p>Changing the reference menus alone keeps your custom settings intact so you can compare them with a different preset.</p>
+<h2 id="how-the-estimates-work">How the estimates work</h2>
+<ul>
+<li>Fractional sensitivities interpolate between adjacent preset values. When only one endpoint has extra speed, the model preserves its ramp timing while the extra speed fades to zero.</li>
+<li>The reverse match minimizes the sum of squared relative yaw and pitch errors across all neighboring base-speed pairs. Each error uses the custom speed as its divisor, with a minimum divisor of 1. Presets 7 and 8 share the same base speeds.</li>
+<li>The response graph rescales stick travel between the inner deadzone and outer threshold. At curve settings 0, 10, 20, and 30 it uses linear, quadratic, cubic, and fourth-power responses. Intermediate settings blend neighboring outputs.</li>
+<li>The full-stick graph adds extra speed after a delay. Deadzone presets of 0%, 15%, and 30%, the 2% outer threshold, and the timing scale are model assumptions.</li>
+</ul>
+<p>The base-speed estimate excludes curve and acceleration effects. The graphs show those separately. Apex may round decimal values. Aim assist, optics, FOV, diagonal movement, and hardware variation are outside this model.</p>
+<h2 id="development">Development</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>Calculator layout and guide</td>
+</tr>
+<tr>
+<td><code>style.css</code></td>
+<td>Responsive layout and theme</td>
+</tr>
+<tr>
+<td><code>model.js</code></td>
+<td>Presets, interpolation, reverse matching, and response functions</td>
+</tr>
+<tr>
+<td><code>app.js</code></td>
+<td>Slider interactions, graph rendering, and copying settings</td>
+</tr>
+<tr>
+<td><code>tests/model.test.cjs</code></td>
+<td>Model tests using Node's built-in test runner</td>
+</tr>
+</tbody>
+</table>
+<p>Run the tests with Node.js 18 or later.</p>
+<pre><code class="language-sh">node --test tests/model.test.cjs
+</code></pre>
+<p>These tests check mathematical consistency. In-game accuracy still needs independent testing.</p>
+<h2 id="references">References</h2>
+<p>The preset values and ramp points come from <a href="https://www.reddit.com/r/CompetitiveApex/comments/wvr1w8/values_for_standard_sensitivities_from_vpk_files/">community-extracted game tables</a>. The defaults and curve model draw on a <a href="https://github.com/240hz/ApexConfigs/blob/master/profile.cfg">sample PC profile</a> and <a href="https://note.com/legit_raven3477/n/n0ca81affc718">community analysis of controller input</a>.</p>
+<p>Aimshift is an independent community tool and is not affiliated with EA or Respawn.</p>
+</div></article><aside class="side"><div class="sidebox"><h2>Downloads & resources</h2><a class="action primary" href="https://alc.adderall.pro">Open calculator <span>↗</span></a><a class="action" href="https://github.com/40469420/ALC-Aimshift/archive/refs/heads/main.zip">Download source ZIP <span>↗</span></a><a class="action" href="https://github.com/40469420/ALC-Aimshift">GitHub repository <span>↗</span></a><a class="action" href="https://github.com/40469420/ALC-Aimshift/issues">Report an issue <span>↗</span></a></div><div class="sidebox tocbox"><h2>On this page</h2><ul class="toc" id="toc"></ul></div></aside></div><footer class="footer"><span>Machixo</span><a href="https://github.com/40469420">View repositories on GitHub ↗</a></footer></main></body></html>
+

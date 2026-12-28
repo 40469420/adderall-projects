@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Controller tuning, profiles, calibration, and diagnostics."><meta name="color-scheme" content="dark"><title>Stick Abuse · Machixo</title><link rel="stylesheet" href="../../style.css"><script defer src="../../main.js"></script></head><body><header><div class="bar"><a class="brand" href="../../index.html"><span class="mark">M</span><span>Machixo<small>Projects</small></span></a><nav class="toplinks" aria-label="Main navigation"><a class="active" href="../../index.html">Projects</a><a href="https://github.com/40469420/">GitHub ↗</a><a href="https://adderall.pro">adderall.pro ↗</a></nav></div></header><main class="shell"><a class="crumb" href="../../index.html">← All projects</a><section class="detail-head"><span class="category">Controller tools · Windows desktop app · WebHID</span><h1>Stick Abuse</h1><p>Controller tuning, profiles, calibration, and diagnostics.</p></section><div class="cover hero-cover"><img src="https://stick.adderall.pro/assets/desktop-NyOd_nqk.webp" alt="Stick Abuse preview"><video muted loop playsinline preload="none" poster="https://stick.adderall.pro/assets/desktop-NyOd_nqk.webp" data-preview="https://stick.adderall.pro/assets/desktop-C7GNZVHf.mp4" aria-label="Stick Abuse animated preview"></video><span class="preview-label">Animated preview</span></div><button class="quiet" type="button" id="motion-toggle" aria-pressed="false" style="margin-bottom:20px">Pause preview</button><div class="detail-layout"><article class="doc"><div class="doc-title"><h2>Documentation</h2><a href="https://github.com/40469420/Stick-Abuse-Limited#readme">Original README ↗</a></div><div class="markdown"><h1 id="stick-abuse-limited">Stick-Abuse-Limited</h1>
+<div class="markdown-alert markdown-alert-warning">
+<p class="markdown-alert-title"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p>
+<p></p>
+<h2 id="disclaimer">⚠️ DISCLAIMER ⚠️</h2>
+<p>This version has no affiliation with the original outside the owner knowing it exists. My beliefs on these features are my own and my own only. At no point can you run games with official stances while in bannable/abusable states. Do not bother. Create your own fork.</p>
+</div>
+<p>The full feature set targets the <strong>GameSir G7 Pro 8K</strong>. Other supported controllers keep their existing controls; availability depends on the model, firmware and connection mode.</p>
+<h2 id="download">Download</h2>
+<p>Get the installer from <a href="https://github.com/40469420/Stick-Abuse-Limited/releases/latest">GitHub Releases</a>. Installed copies check this repository for updates and offer to restart when an update is ready. Portable builds, when listed on a release, are separate downloads.</p>
+<h2 id="shared-profiles-configs">Shared profiles &amp; configs</h2>
+<p>Browse <a href="https://github.com/40469420/Stick-Abuse-Limited/blob/main/community/README.md">Machixo’s profiles and configs</a> for downloadable backups, import instructions and shared settings.</p>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Shift layers (G7 Pro 8K):</strong> a shared alternate profile with hold/toggle activation and independent tuning, bindings and macros.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sticks</td>
+<td>Live original-axis/range previews, precise sliders with nudges, deadzones, anti-deadzones, custom response curves staged immediately with optional spline smoothing, shape, linear full-range preset and separate PureRaw and PureRaw Deadzone (Processing) options.</td>
+</tr>
+<tr>
+<td>Device</td>
+<td>Polling-rate settings, standard 8–12-bit resolution and experimental higher-bit requests.</td>
+</tr>
+<tr>
+<td>Center offsets</td>
+<td>Independent stick-center adjustment with directional nudges, mouse dragging and live previews.</td>
+</tr>
+<tr>
+<td>Triggers</td>
+<td>Live output gauges and staged range visualization. Separate LT/RT input and output ranges, adaptive/fixed hair triggers and response curves.</td>
+</tr>
+<tr>
+<td>Gyro</td>
+<td>Live stick plots and raw gyro/accelerometer words. Aim/Tilt configurations, activation combinations, yaw/roll mapping, inversion, sensitivity and response tuning.</td>
+</tr>
+<tr>
+<td>Keybindings</td>
+<td>Controller, keyboard and mouse outputs; up to three simultaneous outputs, toggle and turbo.</td>
+</tr>
+<tr>
+<td>Macros</td>
+<td>Button/key recording, editable hold and delay timings, step reordering and duplication, playback preview, and reusable files.</td>
+</tr>
+<tr>
+<td>Calibration</td>
+<td>Sticks, triggers, combined calibration, motion sensor and guided fine stick tuning.</td>
+</tr>
+<tr>
+<td>RC filters</td>
+<td>Independent −10 to +10 levels, noise comparisons, optional reconnect resets and independent force-close guards for Apex, The Finals, Battlefield, Rainbow Six Siege and Destiny 2.</td>
+</tr>
+<tr>
+<td>Profiles</td>
+<td>Read, back up, restore and transfer controller profiles.</td>
+</tr>
+<tr>
+<td>Lab</td>
+<td>Report timing, XInput state-change rates, center noise, range, snapback, trigger sweeps, guided linearity passes, elevated kernel USB completion-rate testing and saved comparisons.</td>
+</tr>
+<tr>
+<td>Bit-depth verification</td>
+<td>Guided 12-bit versus higher-bit captures, per-axis output-step and noise comparisons, restoration and JSON export.</td>
+</tr>
+<tr>
+<td>Steam</td>
+<td>Export stick settings to supported Steam configurations.</td>
+</tr>
+<tr>
+<td>Firmware</td>
+<td>G7 Pro 8K flashing plus extremely experimental Tarantula 8K flashing. Model-specific images, full-profile backups and logs. Tarantula flashing may permanently brick the device; hardware downgrade/recovery is untested.</td>
+</tr>
+<tr>
+<td>Marius</td>
+<td>Read-only board discovery and configuration preview.</td>
+</tr>
+</tbody>
+</table>
+<p>PureRaw has an enabled-by-default <strong>Auto reapply on reconnect</strong> checkbox. While the app is running, it temporarily enables Square processing for PureRaw sticks in the active G7 Pro 8K profile, verifies the write, then restores the exact original profile. Other tuning is preserved. Interrupted operations keep a local recovery backup. This is an app-assisted workaround; reconnect behavior was confirmed on the test G7 Pro 8K.</p>
+<p>Midnight is the default appearance. The <strong>Theme</strong> button lets you customize backgrounds, panels, controls, borders, text, accents, status colors and preview markers. Colors are saved on your PC. Explanations sit behind <strong>?</strong> help buttons. Closing the window keeps the app in the tray. Quitting with RC enabled prompts you to reset it first.</p>
+<p>LeadJoy Saber Plus has a dedicated workspace for button remapping, stick curves, ranges and gates, mouse output, trigger ranges and Labs. Writes read back the affected settings for verification. Main and sub-profile editing are supported; sub-profile activation is not exposed. Physical-device validation is still pending.</p>
+<p>Flydigi Apex 5 also supports stick curves, deadzones and LED brightness through a Python hidapi bridge. It requires Python with the <code>hidapi</code> package installed. Close Flydigi Space Station before connecting. Unmapped controls stay disabled.</p>
+<h2 id="simulated-controller">Simulated controller</h2>
+<p>Optional desktop mode for PC macros on standard controller buttons and supported extra buttons. Install ViGEmBus from the app and HidHide from its official release, then use <strong>Data → Simulated controller</strong> to select the physical source and enable playback. HidHide protection is configured and verified automatically. The app preserves compatible hardware bindings and identifies conflicting assignments without rewriting the controller profile.</p>
+<p>Stick Abuse must stay running; the tray is fine. Stopping playback restores its hiding changes. PC macros are saved locally per controller model and are separate from controller backups. Macro steps support editable wait times. G7 Pro 8K has been tested live; Tarantula 8K support has code/protocol tests but still needs physical testing. Xbox 360 rumble feedback is forwarded to the physical controller and released on stop. Physical rumble testing is still pending. PC macros can be edited while stopped; an edit shows “Simulated controller must be turned ON” until playback starts.</p>
+<p>Tuning has separate Sticks, Triggers, Device and Gyro sections. The profile toolbar stays visible while you scroll; changes remain staged until Write to controller. The sidebar groups controller tools, workspace tools and advanced tools, with a collapsible connection panel. Guided calibration and Center Offsets share Calibration. PureRaw options appear in Tuning → Sticks → Shape with an (Experimentals) label. Labs contains performance tools, Steam export and Marius.</p>
+<h2 id="getting-started">Getting started</h2>
+<ol>
+<li>Close GameSir Connect so it releases the controller.</li>
+<li>Connect by USB or a supported 2.4 GHz receiver, rescan, and choose the controller interface marked <strong>★</strong>.</li>
+<li>Back up your profiles before changing settings.</li>
+<li>Select a profile, make your changes, then choose <strong>Write to controller</strong>.</li>
+</ol>
+<p>Center offsets and calibration act immediately. Writing the active profile can briefly disconnect the controller. The bit-depth test changes resolution only with <strong>Apply</strong>; leaving the page does not restore it automatically.</p>
+<h2 id="before-you-use-it">Before you use it</h2>
+<p>The first launch shows a risk acknowledgment with an agreement checkbox and no waiting period. Acceptance is saved locally; clearing app data shows it again. RC and firmware pages retain their separate acknowledgments. Simulated-controller playback starts explicitly from its setup page.</p>
+<p>Macros, turbo, RC filters and other modified inputs may violate game or tournament rules and can lead to bans. Experimental settings may behave differently across firmware versions. Firmware flashing can permanently disable a controller; recovery is not guaranteed.</p>
+<p>Lab reports software-observed behavior. Higher-bit labels and smaller reported steps do not prove sensor resolution, USB polling rate or physical input latency.</p>
+<h2 id="documentation">Documentation</h2>
+<ul>
+<li><a href="https://github.com/40469420/Stick-Abuse-Limited/blob/main/RC-FILTERS.md">RC filters</a></li>
+<li><a href="https://github.com/40469420/Stick-Abuse-Limited/blob/main/CENTER-OFFSETS.md">Center offsets</a></li>
+<li><a href="https://github.com/40469420/Stick-Abuse-Limited/blob/main/CUSTOM-CONTROLS.md">Bindings and macros</a></li>
+<li><a href="https://github.com/40469420/Stick-Abuse-Limited/blob/main/TUNING.md">Triggers, gyro and calibration</a></li>
+<li><a href="https://github.com/40469420/Stick-Abuse-Limited/blob/main/FIRMWARE.md">Firmware instructions and recovery limits</a></li>
+<li><a href="https://github.com/40469420/Stick-Abuse-Limited/releases">Release notes</a></li>
+</ul>
+<h2 id="development">Development</h2>
+<p>Use Node.js 22 LTS.</p>
+<pre><code class="language-powershell">npm ci
+npm run dev
+</code></pre>
+<p>Run checks and build the app:</p>
+<pre><code class="language-powershell">npm run typecheck
+npm test
+npm run build
+</code></pre>
+<p>Build a Windows installer:</p>
+<pre><code class="language-powershell">npm run dist -- --publish never
+</code></pre>
+<p>For a local portable build, use <code>npm run dist:portable -- --publish never</code>. Packages are written to <code>dist/</code>. The updater points to this fork. Version tags trigger the installer release workflow.</p>
+<p>Automated tests use synthetic data and simulated devices. Hardware probes are opt-in. Generated packages, private dumps and vendor updater libraries are excluded from source control.</p>
+<h2 id="credits">Credits</h2>
+<p>Developed by <strong>RealKiyoshi</strong> · <a href="https://www.youtube.com/@realkiyoshi">YouTube</a></p>
+<p>Forked by <strong>@Machixo</strong> · <a href="https://x.com/Machixo">X</a></p>
+<p><a href="https://github.com/40469420/Stick-Abuse-Limited/blob/main/LICENSE">MIT license</a></p>
+<p>The Community Profiles section in Profiles lists the current GitHub collection. Download a shared profile, then use Profiles → Import to load it into a backed-up slot.</p>
+</div></article><aside class="side"><div class="sidebox"><h2>Downloads & resources</h2><a class="action primary" href="https://github.com/40469420/Stick-Abuse-Limited/releases/latest">Download latest release <span>↗</span></a><a class="action" href="https://stick.adderall.pro">Open web workspace <span>↗</span></a><a class="action" href="https://github.com/40469420/Stick-Abuse-Limited/tree/main/community">Shared controller profiles <span>↗</span></a><a class="action" href="https://github.com/40469420/Stick-Abuse-Limited">GitHub repository <span>↗</span></a><a class="action" href="https://github.com/40469420/Stick-Abuse-Limited/issues">Report an issue <span>↗</span></a><a class="action" href="https://github.com/40469420/Stick-Abuse-Limited/releases">All releases & changelogs <span>↗</span></a></div><div class="sidebox tocbox"><h2>On this page</h2><ul class="toc" id="toc"></ul></div></aside></div><footer class="footer"><span>Machixo</span><a href="https://github.com/40469420">View repositories on GitHub ↗</a></footer></main></body></html>
+

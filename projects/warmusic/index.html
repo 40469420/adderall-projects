@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Mix your mic, desktop music and soundboard into a single game microphone input."><meta name="color-scheme" content="dark"><title>WarMusic · Machixo</title><link rel="stylesheet" href="../../style.css"><script defer src="../../main.js"></script></head><body><header><div class="bar"><a class="brand" href="../../index.html"><span class="mark">M</span><span>Machixo<small>Projects</small></span></a><nav class="toplinks" aria-label="Main navigation"><a class="active" href="../../index.html">Projects</a><a href="https://github.com/40469420/">GitHub ↗</a><a href="https://adderall.pro">adderall.pro ↗</a></nav></div></header><main class="shell"><a class="crumb" href="../../index.html">← All projects</a><section class="detail-head"><span class="category">Audio tools · Windows 11 x64</span><h1>WarMusic</h1><p>Mix your mic, desktop music and soundboard into a single game microphone input.</p></section><div class="cover hero-cover screenshot"><img src="https://raw.githubusercontent.com/40469420/WarMusic/main/docs/screenshots/soundboard.png" alt="WarMusic preview"></div><div class="detail-layout"><article class="doc"><div class="doc-title"><h2>Documentation</h2><a href="https://github.com/40469420/WarMusic#readme">Original README ↗</a></div><div class="markdown"><h1 id="warmusic">WarMusic</h1>
+<p>Your mic, your music, one input.</p>
+<p>WarMusic mixes your microphone, music from a desktop app, and local sound clips into a single microphone input for your game. It keeps the game's normal push-to-talk behavior and does not require a music-service login or API.</p>
+<p><img src="https://raw.githubusercontent.com/40469420/WarMusic/main/docs/screenshots/soundboard.png" alt="WarMusic soundboard" /></p>
+<h2 id="download">Download</h2>
+<p>WarMusic supports Windows 11 x64 and requires <a href="https://vb-audio.com/Cable/">VB-CABLE</a> or a compatible virtual cable. VB-CABLE is not bundled.</p>
+<p>Get builds from this repository's <a href="https://github.com/40469420/WarMusic/releases">Releases</a> page. Packages are self-contained, so users do not need to install .NET separately:</p>
+<ul>
+<li><code>WarMusic-&lt;version&gt;-win-x64.exe</code> is a standalone single-file app. Data goes in <code>%LOCALAPPDATA%\WarMusic\data</code>.</li>
+<li><code>WarMusic-&lt;version&gt;-win-x64-portable.zip</code> runs from an extracted writable folder. Data stays beside <code>WarMusic.exe</code>.</li>
+</ul>
+<p>Verify downloads against <code>SHA256SUMS.txt</code>. Current builds are unsigned, so Windows may show a reputation warning.</p>
+<p>Portable mode is selected by the included <code>WarMusic.portable</code> marker or <code>--portable</code>. On the first installed or standalone launch, adjacent legacy data is copied when present; the original remains untouched. To migrate from another folder, use <strong>Preferences → Export/Restore</strong>.</p>
+<h2 id="keep-control-of-the-mix">Keep control of the mix</h2>
+<p>Set separate levels for your microphone, application music, local sounds, and headphones. Voice ducking lowers the music when you speak, then brings it back afterward.</p>
+<p>Use fades for a gradual change or <strong>Cut music</strong> to silence music immediately while keeping your microphone live.</p>
+<h2 id="build-your-soundboard">Build your soundboard</h2>
+<p>Import WAV and MP3 files or a whole folder, organize them into collections, and assign hotkeys. Search your library, mark favorites, queue clips, or preview a sound privately before playing it.</p>
+<p>Your local sounds and application music share the same outgoing mix.</p>
+<h2 id="connect-your-audio">Connect your audio</h2>
+<ol>
+<li>In <strong>Audio</strong>, choose your physical microphone and headphones.</li>
+<li>Select <strong>CABLE Input</strong> as the game output.</li>
+<li>In your game, select <strong>CABLE Output</strong> as the microphone.</li>
+<li>Click <strong>Connect</strong> in WarMusic.</li>
+<li>Start playback in your music app and select it under <strong>Change source</strong>.</li>
+<li>Enable music when you're ready.</li>
+</ol>
+<p>Music starts muted. Your game's push-to-talk still applies.</p>
+<p><img src="https://raw.githubusercontent.com/40469420/WarMusic/main/docs/screenshots/audio.png" alt="WarMusic audio setup" /></p>
+<h2 id="make-it-yours">Make it yours</h2>
+<p>Adjust ducking, choose your hotkeys, and save loadouts for different setups.</p>
+<p><img src="https://raw.githubusercontent.com/40469420/WarMusic/main/docs/screenshots/controls.png" alt="WarMusic controls" /></p>
+<p>Tray controls, optional Windows startup, a desktop overlay, library backups, and local audio health diagnostics are available in <strong>Preferences</strong>.</p>
+<p><img src="https://raw.githubusercontent.com/40469420/WarMusic/main/docs/screenshots/preferences.png" alt="WarMusic preferences" /></p>
+<p>WarMusic has no telemetry, automatic updater, or runtime network dependency. See the <a href="https://github.com/40469420/WarMusic/blob/main/docs/PRIVACY.md">privacy statement</a>.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No music in the game</td>
+<td>Check that music is enabled, WarMusic sends to CABLE Input, and the game uses CABLE Output. Play with audio levels — some games have active voice cancelling to cut out your fan, and -50 dB on your music ain't gonna fly. Jam out.</td>
+</tr>
+<tr>
+<td>Music is too quiet</td>
+<td>Open <strong>Boost &amp; calibration</strong>, measure the source, and apply the suggested adjustment.</td>
+</tr>
+<tr>
+<td>Echo or feedback</td>
+<td>Use headphones and keep the headphone output separate from the cable.</td>
+</tr>
+<tr>
+<td>Wardogs ignores the cable</td>
+<td>Select another microphone in the game, apply it, then select CABLE Output again. This may need repeating each session.</td>
+</tr>
+<tr>
+<td>Bad Audio (Wardogs)</td>
+<td>Nothing. Wardogs audio filters are impassable. Apply more boost but don't peak it out — you'll kill everyone's ears and lose more quality doing that. Use Measure music. If it happens in Arma, that's a setup error. Start from 0; worst case contact me on X.</td>
+</tr>
+</tbody>
+</table>
+<p>See the <a href="https://github.com/40469420/WarMusic/blob/main/docs/SETUP.md">setup guide</a> for detailed routing and troubleshooting.</p>
+<h2 id="build-and-test">Build and test</h2>
+<p>Use Windows 11 x64 and the .NET SDK pinned by <code>global.json</code>:</p>
+<pre><code class="language-powershell">dotnet restore src/WarMusic/WarMusic.csproj --locked-mode -r win-x64
+dotnet restore tests/WarMusic.UnitTests/WarMusic.UnitTests.csproj --locked-mode
+dotnet build src/WarMusic/WarMusic.csproj -c Release --no-restore
+dotnet test tests/WarMusic.UnitTests/WarMusic.UnitTests.csproj -c Release --no-restore
+</code></pre>
+<p>The deterministic suite reports each check independently. Device-dependent checks and the soak runner live in <code>tests/WarMusic.HardwareTests</code>; see the <a href="https://github.com/40469420/WarMusic/blob/main/docs/HARDWARE-TESTING.md">hardware testing guide</a>.</p>
+<p>Release packaging is documented in the <a href="https://github.com/40469420/WarMusic/blob/main/docs/RELEASING.md">release guide</a>. Current releases include the standalone EXE, portable ZIP, SHA-256 checksums, and build provenance.</p>
+<h2 id="about">About</h2>
+<p>WarMusic captures application playback through Windows, including playback from Spotify. It does not use an official Spotify integration, and neither Spotify nor VB-CABLE is bundled.</p>
+<p>WarMusic is not a replacement for a game's radio stack; it feeds the microphone device the game already exposes. Source visibility and licensing remain separate owner decisions.</p>
+<p>Creator links and the development disclaimer are in the app's <strong>Credits</strong> tab.</p>
+<p><a href="https://github.com/40469420/WarMusic/blob/main/docs/THIRD-PARTY.md">Third-party notices</a></p>
+</div></article><aside class="side"><div class="sidebox"><h2>Downloads & resources</h2><a class="action primary" href="https://github.com/40469420/WarMusic/releases/latest">Download latest release <span>↗</span></a><a class="action" href="https://github.com/40469420/WarMusic/blob/main/docs/SETUP.md">Audio routing setup <span>↗</span></a><a class="action" href="https://github.com/40469420/WarMusic/blob/main/docs/PRIVACY.md">Privacy statement <span>↗</span></a><a class="action" href="https://github.com/40469420/WarMusic">GitHub repository <span>↗</span></a><a class="action" href="https://github.com/40469420/WarMusic/issues">Report an issue <span>↗</span></a><a class="action" href="https://github.com/40469420/WarMusic/releases">All releases & changelogs <span>↗</span></a></div><div class="sidebox tocbox"><h2>On this page</h2><ul class="toc" id="toc"></ul></div></aside></div><footer class="footer"><span>Machixo</span><a href="https://github.com/40469420">View repositories on GitHub ↗</a></footer></main></body></html>
+

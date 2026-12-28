@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Customizable controller overlays, 3D rendering, reactive lighting and LCD displays for OBS."><meta name="color-scheme" content="dark"><title>Gamepad Overlay · Machixo</title><link rel="stylesheet" href="../../style.css"><script defer src="../../main.js"></script></head><body><header><div class="bar"><a class="brand" href="../../index.html"><span class="mark">M</span><span>Machixo<small>Projects</small></span></a><nav class="toplinks" aria-label="Main navigation"><a class="active" href="../../index.html">Projects</a><a href="https://github.com/40469420/">GitHub ↗</a><a href="https://adderall.pro">adderall.pro ↗</a></nav></div></header><main class="shell"><a class="crumb" href="../../index.html">← All projects</a><section class="detail-head"><span class="category">Streaming tools · OBS Studio · Windows x64</span><h1>Gamepad Overlay</h1><p>Customizable controller overlays, 3D rendering, reactive lighting and LCD displays for OBS.</p></section><div class="cover hero-cover"><img src="https://stick.adderall.pro/assets/desktop-Ino2buoh.webp" alt="Gamepad Overlay preview"><video muted loop playsinline preload="none" poster="https://stick.adderall.pro/assets/desktop-Ino2buoh.webp" data-preview="https://stick.adderall.pro/assets/desktop-CIj0WUyl.mp4" aria-label="Gamepad Overlay animated preview"></video><span class="preview-label">Animated preview</span></div><button class="quiet" type="button" id="motion-toggle" aria-pressed="false" style="margin-bottom:20px">Pause preview</button><div class="detail-layout"><article class="doc"><div class="doc-title"><h2>Documentation</h2><a href="https://github.com/40469420/gamepad-overlay#readme">Original README ↗</a></div><div class="markdown"><h1 id="gamepad-overlay">Gamepad Overlay</h1>
+<p><a href="https://github.com/40469420/gamepad-overlay/blob/main/LICENSE">GPL-3.0-only</a> · <a href="#license-and-attribution">Copyright and attribution</a></p>
+<p>Show stick movement, trigger pulls and button presses directly in OBS Studio. Pick an Xbox or PlayStation layout, then style it in the Controller Customizer while you watch the preview.</p>
+<p><strong><a href="https://github.com/40469420/gamepad-overlay/releases/download/v2.0.0/gamepad-overlay-v2.0.0-setup.exe">Download for Windows x64</a></strong> · <a href="https://github.com/40469420/gamepad-overlay/releases/download/v2.0.0/gamepad-overlay-v2.0.0-windows-x64.zip">Manual ZIP</a> · <a href="https://github.com/40469420/gamepad-overlay/releases/download/v2.0.0/gamepad-overlay-v2.0.0-sender.zip">Gaming PC sender</a> · <a href="https://github.com/40469420/gamepad-overlay/releases/tag/v2.0.0">Release notes</a></p>
+<p><img src="https://raw.githubusercontent.com/40469420/gamepad-overlay/main/docs/gamepad-overlay-2.0.gif" alt="Gamepad Overlay 2.0 trailer showing 3D Studio, interactive controller environments, Twitch reactions and layered LCD displays" /></p>
+<h2 id="get-started">Get started</h2>
+<ol>
+<li>Close OBS Studio. Run the installer and confirm the detected OBS folder. For portable OBS, extract the manual ZIP into the folder containing <code>bin</code>, <code>data</code> and <code>obs-plugins</code>. Merge the two folders when prompted.</li>
+<li>Open OBS. Under <strong>Sources</strong>, select <strong>+ → Gamepad Overlay</strong>.</li>
+<li>Open <strong>Properties → Open Controller Customizer</strong>. In <strong>Appearance</strong>, choose your input device and layout, then move a stick to check the preview.</li>
+<li>Open <strong>Presets</strong>, choose a look, select <strong>Load preset</strong>, then <strong>Apply</strong>.</li>
+</ol>
+<p>The Windows x64 plugin supports SDL3 and XInput. The release build passed load tests in OBS Studio 31.1.2, 32.0.4 and 33.0.3.</p>
+<h2 id="stream-from-a-second-pc">Stream from a second PC</h2>
+<p>Install the plugin on the streaming PC. In <strong>Appearance → Input device</strong>, select <strong>Gaming PC over LAN</strong>, create a pairing code and click <strong>Apply</strong>. Keep the code off stream. On the gaming PC, extract the sender ZIP, run <code>gamepad-sender.exe</code>, enter the code and click <strong>Start sending</strong>. Both PCs should be on the same private network.</p>
+<p>See the <a href="https://github.com/40469420/gamepad-overlay/blob/main/docs/dual-pc.txt">dual-PC guide</a> for manual addressing, reconnects and pairing.</p>
+<h2 id="make-it-yours">Make it yours</h2>
+<p>With the Customizer canvas focused, press <strong>Ctrl+F</strong> to search. Try <strong>studio angle</strong> to find camera angles under 3D Studio. Words can appear in any order. Search covers visible setting names, sections and setting keys. <strong>Esc</strong> clears a search before closing the window.</p>
+<p>Open <strong>3D Studio</strong> and drag the controller to rotate it. Hold <strong>Shift</strong> while dragging to snap yaw and pitch to 5° increments. Left, Front and Right highlight when the camera matches their angles.</p>
+<ul>
+<li><strong>Rendering</strong> — Choose Classic, GPU Studio or 3D Studio in <strong>Controller Customizer → 3D Studio → Studio rendering</strong>. You can see the selected renderer in the Customizer. Click <strong>Apply</strong> to update the OBS canvas.</li>
+<li><strong>Twitch</strong> — Show chat, alerts and channel stats on the LCD while GIFs and Spotify continue playing underneath.</li>
+<li><strong>Stick wells</strong> — Set each stick independently. Try Koi Pond, Liquid Mercury or Aurora, then layer trails, radar blips and rim impacts.</li>
+<li><strong>Shell and buttons</strong> — Change materials, lighting, button colors, icons and press depth. Add your own animated shell skin.</li>
+<li><strong>LCD</strong> — Play a GIF, show Spotify desktop playback, combine both, or arrange custom layers. The circular logo display can play its own GIF.</li>
+<li><strong>Presets</strong> — Save a personal JSON backup before experimenting. A shareable JSON omits local media paths and private text. Choose <strong>Export portable folder</strong> to include selected PNG or GIF files. Each file is optional and retains its embedded metadata. Review the files before sharing.</li>
+<li><strong>Moving a design</strong> — Copy the entire <strong>.gpopack</strong> folder to its permanent location. Choose <strong>Browse JSON</strong> and open <strong>preset.json</strong> inside it. Check the preview for missing media before choosing <strong>Load preset</strong>, then <strong>Apply</strong>. Keep the folder in place while the design is in use.</li>
+</ul>
+<h2 id="obs-hotkeys-and-diagnostics">OBS hotkeys and diagnostics</h2>
+<p>In <strong>OBS → Settings → Hotkeys</strong>, find the Gamepad Overlay source. All five actions start unbound. Assign <strong>Hide / restore entire overlay</strong> for privacy. It hides the entire source in OBS, including incoming Studio frames. It does not hide an independent desktop window or stop media services. Privacy and pause toggles reset when the source is recreated.</p>
+<p>With the plugin rendering locally, <strong>Next LCD card</strong> advances the rotation. <strong>Increment local counter</strong> and <strong>Reset local counter</strong> change the manual or controller counter, leaving Twitch totals intact. Reset returns to the configured starting value. <strong>Pause / resume Twitch effects</strong> suppresses shell reactions while keeping chat and statistics active.</p>
+<p>Open the source properties and click <strong>Refresh diagnostics</strong> for a snapshot of the last active renderer, controller connection, lighting mix, Spotify metadata source and toggle states. Studio frames replace the plugin's local renderer, so local input and media details are omitted while receiving. The report excludes account names, song titles, chat and local paths.</p>
+<h2 id="twitch-reactions-and-lcd-widgets">Twitch reactions and LCD widgets</h2>
+<p>Under <strong>Twitch → Reaction queue</strong>, set each event type to Low, Normal or High. All start at Normal. The current event finishes first, then the highest priority waiting effect plays. Ties play in arrival order. Up to eight events wait for up to 15 seconds. When full, a higher priority event replaces the newest one at the lowest priority. Multiple pending Bits events share one effect while the counter still tracks the total.</p>
+<p>Double-click <strong>Gamepad Overlay</strong> under <strong>Sources</strong>, then choose <strong>Open Controller Customizer</strong>.</p>
+<p><strong>Controller reactions.</strong> In <strong>Twitch → Controller reactions</strong>, pick Off, Pulse, Rainbow, Ice or Custom glow separately for new subscriptions, incoming raids, Bits and channel point redemptions. Set minimum raid size and Bits per event. For redemptions, enable <strong>Channel point reactions</strong> and enter the exact reward title. Existing reward glows keep their color and cooldown. New subscription, raid and Bits effects start off. These effects color the controller shell, so use a layout with a visible shell.</p>
+<p><strong>Try it offline.</strong> Choose <strong>Preview 30s without signing in</strong> on the Twitch page. The preview cycles through a sample follow, subscription, raid, Bits and redemption, then chat or cards. The sample events stay in the Customizer. Enable the main LCD to see the labels. For live use, connect the broadcaster account, enable Twitch and click <strong>Apply</strong>. If you connected an earlier build, reconnect to grant the new read-only Bits permission. The <a href="https://dev.twitch.tv/docs/eventsub/reference/channel">Twitch EventSub channel reference</a> describes the events. The plugin uses incoming raids, new subscriptions including gift recipients, and Bits use including cheers and power-ups. Automatic subscription renewals and extension purchases are outside those events.</p>
+<p><strong>LCD displays → Widgets and rotation.</strong> Enable the main LCD and choose a custom message, local 12- or 24-hour clock, or labeled counter. Adjust each card's size and position, then set <strong>Seconds per card</strong>. Cards take over the LCD while active. Follow and subscription alerts have priority, then visible chat. Disable all cards to return to your underlying layers when chat is idle.</p>
+<ul>
+<li>Manual counters display the starting value. Button counters add each new A / Cross press or each face button press, counting simultaneous buttons separately. Button counts belong to this source and reset on source recreation, disabling the counter or changing its input.</li>
+<li>Subscriptions, incoming raids, Bits and redemptions count events observed during the current Twitch session. Bits use the amount spent. Totals are shared across sources and include events below the lighting thresholds. The viewer, uptime, follower and subscriber cards remain under <strong>Twitch → LCD rotation</strong>.</li>
+<li>Shareable exports omit the custom message, counter label and starting value.</li>
+</ul>
+<p><strong>Color takeover.</strong> Choose <strong>Color takeover (#RRGGBB)</strong> as the channel point reward effect. Enable viewer text input on the matching Twitch reward. A viewer can enter a six-digit hex color such as <code>#23D9BC</code>. Missing or invalid colors use the configured fallback. The original finish returns when the timer expires.</p>
+<p><strong>Subscriber engraving.</strong> Enable <strong>Engrave subscriber name on left grip</strong> to reveal the latest subscriber's display name for the alert duration. This works independently of the LCD alert. The regular engraving returns afterward. The reactions mute hotkey suppresses the temporary name.</p>
+<h2 id="living-environments">Living environments</h2>
+<p>Open <strong>Controller Customizer → Presets</strong> and preview <strong>Koi Aquarium</strong>, <strong>Blue Tide</strong>, <strong>Rainfall</strong>, <strong>Snowfall</strong> or <strong>Aurora Pulse</strong>. Select <strong>Load preset</strong>, then <strong>Apply</strong>. Save your existing design first if you want to keep it.</p>
+<p>To add effects to your current design, open <strong>Appearance → Living environments</strong>. This section is available when the controller shell is visible. The new effects start off in existing scenes.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Try it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inside the shell → Koi aquarium</td>
+<td>Move either stick toward a fish or tap a nearby button to scatter the school. Choose the water color and opacity.</td>
+</tr>
+<tr>
+<td>Inside the shell → Liquid</td>
+<td>Set a fill level, then flick a stick or press a button. The waterline tilts, ripples and settles. Choose <strong>Clear</strong> under <strong>Shell material</strong> to reveal the electronics.</td>
+</tr>
+<tr>
+<td>Weather</td>
+<td>Add rain or snow to any finish. Adjust density or enable stick tilt under <strong>Motion &amp; idle</strong> to change the wind as you move.</td>
+</tr>
+<tr>
+<td>Weather accumulation</td>
+<td>With Rain or Snow selected, increase accumulation to collect beads or snow on the shell. Press a nearby button to shake it loose. Set accumulation to zero to keep only falling rain or snow.</td>
+</tr>
+<tr>
+<td>Light from stick wells</td>
+<td>Pick an animated style under <strong>Stick wells</strong>, then increase the light level. Software wells use colors from their last painted frame. GPU wells use the animation phase, motion and palette without reading back GPU textures.</td>
+</tr>
+<tr>
+<td>Light trails between buttons</td>
+<td>Tap two controls within two seconds. A pulse travels from the first to the second. Choose the trail color independently.</td>
+</tr>
+</tbody>
+</table>
+<p>The effects work in Classic, GPU Studio and 3D Studio. The shell animation updates at up to 15 fps in Studio's <strong>Performance</strong> profile and 30 fps otherwise. Button presses can trigger an immediate redraw. Input and tilt retain the overlay's existing timing. For a lighter setup, use a single effect. <strong>Factory</strong> resets the look, including these effects.</p>
+<p><strong>LCD displays → Custom layers → Interactive aquarium</strong> adds a movable, reorderable aquarium. Move either stick to steer the fish away. At the default size, position and full opacity, koi also swim between the stick wells and display on a full controller. Lower the opacity or resize or move this layer to contain the fish inside the LCD.</p>
+<h2 id="audio-reactive-lighting">Audio-reactive lighting</h2>
+<p><strong>Lighting → Shell equalizer</strong> maps 16 frequency bands from the selected OBS track across the shell. Route Spotify to a dedicated OBS audio track and select that track for a music-only response. The plugin reads the mixed audio for that track, so other sounds routed there also affect the lighting. The equalizer works with the LCD off. Its colors follow the left and right lighting colors, or the album palette when matching artwork is active.</p>
+<p><strong>Motion &amp; idle → Input heatmap</strong> can now accumulate presses for the current session. Each new press adds heat. Holding a button counts once. Turn off accumulation to use the original timed fade. Changing input device or turning off the heatmap clears the counts.</p>
+<p>In <strong>Controller Customizer → Lighting</strong>, enable <strong>Audio-reactive lighting</strong>. Choose an OBS track or follow the LCD audio track (track 1 by default). Lighting works with the LCD off. To keep voice and game sounds out of the effect, pick a track that carries only music.</p>
+<p>Choose <strong>Bass</strong> for a kick-driven pulse, <strong>Full mix</strong> for the whole song, or <strong>Split across controller</strong> for bass on the left, mids in the center and treble on the right. Adjust sensitivity and fade time, then pick the two end colors. The effect can light the perimeter, the stick wells or both. Floating layouts use the visible stick wells.</p>
+<h2 id="studio-lcd-and-stick-wells">Studio, LCD and stick wells</h2>
+<p>Pick Porcelain, Obsidian, Aquarium, Titanium, Aurora or Crystal in Presets to try a complete look. Loading a 3D look switches to the fixed controller layout. Preview first and use Undo to recover your draft. Static previews omit live audio and Spotify listeners.</p>
+<p>Select <strong>3D Studio</strong> under <strong>Renderer</strong> to see the following controls.</p>
+<ul>
+<li><strong>Input rocking</strong> adds a small impulse on a new button press or trigger squeeze. Hold a button and the body settles. For continuous stick tilt, enable Gyroscopic movement under Motion &amp; idle.</li>
+<li><strong>Component finishes</strong> lets you choose the shell, grip area and face buttons independently. Original keeps the underlying artwork. Glass and chrome use simulated highlights. Set the shell material under Appearance for transparent interiors.</li>
+<li><strong>LCD and wells</strong> offers OLED, Retro LCD and Dot matrix treatments, adjustable screen depth and optional glass over the open wells. Liquid gravity uses the camera and stick tilt in GPU liquid styles such as Liquid Mercury. Custom well tuning can switch the effect to CPU rendering.</li>
+<li><strong>Preview render</strong> reports smoothed milliseconds for preview drawing and readback. This excludes time waiting for input and does not measure game or OBS frame rates.</li>
+</ul>
+<p><strong>Gameplay reflections.</strong> Select GPU Studio or 3D Studio in <strong>3D Studio</strong>. Under <strong>Environment and finish</strong>, choose <strong>Reflect visible source (OBS canvas)</strong>, adjust <strong>Gameplay reflection</strong> and click <strong>Apply</strong>. If you choose Game Capture, place it below the overlay. The plugin samples the layers OBS has already drawn behind the controller, including any other graphics below it. This avoids a second Game Capture draw. Other video inputs are sampled directly. Hidden inputs, scenes and Gamepad Overlay sources are excluded. The Customizer shows the configured environment. Shared presets omit the local source selection.</p>
+<p><strong>Performance profile.</strong> Live reflections and Koi Pond backgrounds update at up to 15 fps in this profile and 30 fps in the other profiles. Stick movement and tilt follow your animation limit. Button transitions can still redraw immediately. To isolate the cost of reflections, set <strong>Reflect visible source (OBS canvas)</strong> to <strong>Off</strong> and click <strong>Apply</strong>.</p>
+<p><strong>Adaptive well backgrounds</strong> defaults to Off. Under Performance, choose a 4, 8 or 12 ms target for the overlay worker. After eight consecutive slow draws, animated CPU backgrounds such as Koi Pond step down to 15 fps, then 10 fps if needed. Each 60 consecutive draws below 65% of the target restores one step. Input polling, button redraws and GPU effects keep their usual timing. This setting measures overlay drawing time only and cannot detect game or OBS frame drops.</p>
+<p><strong>Surface and lighting.</strong> Use <strong>Surface detail</strong> to add fingerprints, fine scratches, metallic flakes or textured rubber grips. Under <strong>Light and shadows</strong>, increase <strong>RGB light spill</strong> to light the shell and well walls from the perimeter, album palette or audio. <strong>Button travel</strong> adds adjustable rebound and smooths trigger movement. The pressure indicator still uses the actual trigger reading.</p>
+<p><strong>LCD displays.</strong> Enable <strong>Curved LCD glass</strong> for a refracted image with adjustable curvature, backlight bleed and pixel density. Enable <strong>Spotify</strong> or <strong>Album art</strong> for cover fades and optional album colors on the perimeter and wells. The LCD prefers Spotify’s Windows media session. If track details are missing, it checks the Spotify desktop window for the artist and title and uses the playback slider when available. Album art requires a media session with artwork. Desktop fallback works while Spotify shows a track title.</p>
+<p><strong>Input history.</strong> A plus sign joins overlapping inputs pressed within about 45 ms. Hold labels update in tenths of a second. Shorter presses show as taps. Use <strong>Directional arrows</strong> to include either stick or both. L and R identify the stick. The direction activates above 60% deflection and releases below 42% to avoid flickering near the threshold.</p>
+<p><strong>Stick wells.</strong> Koi steer around the cursor and each other. Quick movements into the rim create splashes in liquid wells, and moving through Embers pushes particles away. Choose <strong>Ink in Water</strong> and enable <strong>Mix two pigments</strong> to choose two colors. Direction controls their ratio and speed controls how much pigment enters the fluid. <strong>Spread onto shell</strong> extends the glow and impact waves beyond the well. Floating layouts have no shell.</p>
+<h2 id="canvas-and-layers">Canvas and layers</h2>
+<p>Open <strong>Controller Customizer → Canvas &amp; layers</strong> and enable <strong>Floating layout</strong>. The shell disappears and the 12 floating components become editable. Turn floating layout off to return to the shell. Your arrangement stays saved.</p>
+<ul>
+<li>Drag a component to move it. Drag a corner to resize it proportionally, or drag the top dot to rotate it. Use the arrow keys to nudge by one pixel and Shift with an arrow for ten.</li>
+<li>Snap matches edges and centers to the canvas and visible layers. Pink guides mark the match. Hold Alt to move freely or Shift to rotate in 15° steps.</li>
+<li>Drag a layer row to change the drawing order. The top row draws in front. The eye controls visibility and the padlock protects a layer from editing.</li>
+<li>Ctrl-click multiple components, then choose <strong>Group</strong> to transform them together. Select a group and choose <strong>Ungroup</strong> to separate it. Alignment buttons align a single object to the canvas or multiple objects to their shared bounds.</li>
+<li><strong>Undo</strong> and <strong>Redo</strong> work on the draft. Click <strong>Apply</strong> to update OBS. Use <strong>Presets → Save JSON</strong> to keep a copy of the layout.</li>
+</ul>
+<p>For recent button presses, open <strong>LCD displays</strong>, enable the LCD, choose <strong>Custom layers</strong> and enable <strong>Input history</strong>. The newest input has a brighter outline. Eight to ten inputs use two rows, read left to right from the top row.</p>
+<h2 id="d-studio">3D Studio</h2>
+<p>With the <strong>3D Studio</strong> renderer selected, adjust these controls in the Customizer.</p>
+<ul>
+<li><strong>Exploded view</strong> lifts the face buttons, stock D-pad and triggers while they continue to respond to input. <strong>Extra button height</strong> raises the face caps independently.</li>
+<li><strong>Surface engraving</strong> adds recessed lettering to the left grip. <strong>Engraved logo</strong> uses the silhouette of a transparent PNG. Personal text stays out of shareable presets.</li>
+<li><strong>Studio environment</strong> offers Sunset, Arcade, Moonlight and Photo studio. Choose Custom to use your own environment color.</li>
+<li><strong>Stick directional lighting</strong> moves the key light and shadows with either stick. Leave gyroscopic movement off to keep the camera still.</li>
+</ul>
+<p>Use the full controller shell with Direct3D 11. Floating components use Classic.</p>
+<p>Open <strong>3D Studio</strong> and drag the controller to rotate it. <strong>Left</strong>, <strong>Front</strong> and <strong>Right</strong> keep your camera zoom and perspective. <strong>Reset</strong> restores all five camera controls. Each drag counts as one undo step. When the 3D Studio renderer is active on this page, the wheel changes camera zoom on the draft. Apply to update OBS. On other pages the wheel changes preview magnification only.</p>
+<p>The Customizer renders Studio previews in a separate Direct3D context. A static preview redraws when something changes, and minimizing the editor pauses the preview. If graphics initialization fails, the editor falls back to Classic.</p>
+<ul>
+<li>Start with <strong>Balanced</strong>, a horizontal angle of <strong>−20°</strong>, a vertical angle of <strong>−12°</strong> and zoom at <strong>100%</strong>. The camera fits the controller before zooming. Values above 100% can crop it. Set perspective to zero for an orthographic view.</li>
+<li>Enable <strong>Physical button depression</strong> for face buttons, D-pad, stick clicks and triggers. <strong>Gyroscopic movement (sticks)</strong> adds tilt from the sticks. Leave it off for a stationary camera.</li>
+<li>Performance draws at 800 × 520, Balanced at 1200 × 780, and Quality and Custom at 1600 × 1040. The source always outputs 800 × 520. Custom also exposes the liquid grid size.</li>
+</ul>
+<h2 id="build-from-source">Build from source</h2>
+<p>To build the installer, use the <a href="https://github.com/40469420/gamepad-overlay/releases/download/v2.0.0/gamepad-overlay-v2.0.0-source.zip">complete source ZIP</a>. If building from a Git checkout, copy <code>bad-apple.gif</code> from the manual ZIP to <code>data/obs-plugins/gamepad-overlay/</code> before staging.</p>
+<p>Use Visual Studio 2022 with C++ build tools, the Windows SDK, CMake 3.24 or newer and matching x64 <a href="https://github.com/obsproject/obs-studio/tree/31.1.2">OBS development files</a>.</p>
+<pre><code class="language-powershell">cmake -S . -B build -G &quot;Visual Studio 17 2022&quot; -A x64 -DCMAKE_PREFIX_PATH=&quot;C:/path/to/obs-dev&quot;
+cmake --build build --config Release
+cmake --install build --config Release --prefix stage
+</code></pre>
+<p>CMake downloads SDL 3.2.28 on the first build. The standalone sender builds alongside the plugin. To package the staged files, run <code>./installer/build-installer.ps1 -Stage ./stage -Output ./gamepad-overlay-v2.0.0-setup.exe</code> in PowerShell.</p>
+<p>The OBS package should export <code>OBS::libobs</code>. For separate headers and libraries, replace the prefix argument with <code>-DOBS_INCLUDE_DIR=&quot;C:/path/to/include&quot; -DOBS_IMPORT_LIBRARY=&quot;C:/path/to/obs.lib&quot;</code>. Include the generated OBS configuration header.</p>
+<p>For compatibility with OBS 31 through 33, use the OBS 31.1.2 headers and import library. A plugin built against newer headers can fail to register on earlier OBS versions.</p>
+<h3 id="renderer-checks">Renderer checks</h3>
+<p>The optional <code>layout-check</code> target tests LCD button order, grouping, locking, canvas transforms, snapping, undo, layer ordering and JSON round trips. Run it from the staged folder with the OBS runtime DLLs available. It writes close-ups, both controller layouts and the editor preview as PNGs.</p>
+<p>Build the optional <code>studio-check</code> target in Release and run it from the staged folder with the OBS runtime DLLs available to the executable. It checks the editor preview, camera controls, trigger cache, idle fades and simulated controller input, then saves the editor and both controller layouts as PNGs. The CPU measurement covers advancing state, painting and taking a snapshot. GPU timestamps cover the Studio draw and resolve. Both exclude readback. These timings describe the test scene on the current machine.</p>
+<p>The optional <code>audio-check</code> target injects generated tones at the OBS callback boundary to test track selection, frequency response, fading and interaction with the LCD. It uses no audio device.</p>
+<p>Run <code>detail-check</code> from the staged directory to exercise the springs, koi, ink, input history, synthetic media timeline, artwork transitions and Studio shaders. Use <code>--movie</code> to write a 960 × 640 BGRA sequence at 30 fps. Run <code>reflection-check</code> from an isolated OBS runtime with its <code>data/libobs</code> directory and the staged plugin root as arguments. It switches a synthetic source from red to blue, checks the rendered video, hides the input and verifies that sampling stops.</p>
+<p>Run <code>studio-check --showcase</code> from a staged folder to exercise the new controls and save diagnostic BGRA frames on both layouts. The test uses simulated controller input and subscriber events.</p>
+<p>Pass <code>--movie</code> to write an eight-second, 60 fps premultiplied BGRA file named <code>studio.raw</code> at 800 × 520.</p>
+<p>Run the optional <code>stream-check</code> target from a staged folder to test sample EventSub payloads, thresholds, cooldowns, counters and LCD rendering without signing in. It writes <code>stream-preview.png</code>. Run <code>audio-runtime-check</code> from a separate libobs runtime with the same arguments as <code>reflection-check</code>. It generates a 100 Hz tone and verifies the rendered lighting during silence, track changes and disable. No microphone or capture source is required.</p>
+<h2 id="license-and-attribution">License and attribution</h2>
+<p><strong>Copyright © 2026 Machixo</strong></p>
+<p>The Gamepad Overlay plugin, standalone sender and installer are licensed under the <a href="https://github.com/40469420/gamepad-overlay/blob/main/LICENSE">GNU General Public License, version 3 only</a> (<code>GPL-3.0-only</code>). You can use, modify and redistribute the software, including commercially, without asking first if you follow the GPL.</p>
+<ul>
+<li>Keep the applicable copyright, license and warranty notices intact and include a copy of the GPL.</li>
+<li>When distributing modified versions, clearly mark your changes and their dates. License the covered work under GPLv3.</li>
+<li>When sharing binaries, make the corresponding source code available to recipients as required by <a href="https://github.com/40469420/gamepad-overlay/blob/main/LICENSE#L245">section 6 of the GPL</a>. For downloads, you can offer the matching source alongside the binaries at no additional charge.</li>
+</ul>
+<p>The license grants no permission to impersonate Machixo or imply official endorsement. Please label unofficial builds clearly and link back to the <a href="https://github.com/40469420/gamepad-overlay">original project</a>.</p>
+<p>Third-party materials and trademarks remain subject to their respective terms. See the <a href="https://github.com/40469420/gamepad-overlay/blob/main/data/obs-plugins/gamepad-overlay/LCD-ART.txt">LCD artwork credits</a> and <a href="https://github.com/40469420/gamepad-overlay/blob/main/data/obs-plugins/gamepad-overlay/INTERIORS.txt">shell artwork notes</a>. The software license does not cover separate promotional materials such as the release trailer and thumbnail.</p>
+<p><a href="https://github.com/40469420/gamepad-overlay/issues">Report an issue</a> · <a href="https://x.com/Machixo">Machixo on X</a> · <a href="https://stick.adderall.pro">Stick Abuse</a></p>
+</div></article><aside class="side"><div class="sidebox"><h2>Downloads & resources</h2><a class="action primary" href="https://github.com/40469420/gamepad-overlay/releases/latest">Download latest release <span>↗</span></a><a class="action" href="https://github.com/40469420/gamepad-overlay/blob/main/docs/dual-pc.txt">Dual-PC setup guide <span>↗</span></a><a class="action" href="https://github.com/40469420/gamepad-overlay/blob/main/docs/gamepad-overlay-2.0.gif">Watch full trailer <span>↗</span></a><a class="action" href="https://github.com/40469420/gamepad-overlay">GitHub repository <span>↗</span></a><a class="action" href="https://github.com/40469420/gamepad-overlay/issues">Report an issue <span>↗</span></a><a class="action" href="https://github.com/40469420/gamepad-overlay/releases">All releases & changelogs <span>↗</span></a></div><div class="sidebox tocbox"><h2>On this page</h2><ul class="toc" id="toc"></ul></div></aside></div><footer class="footer"><span>Machixo</span><a href="https://github.com/40469420">View repositories on GitHub ↗</a></footer></main></body></html>
+
