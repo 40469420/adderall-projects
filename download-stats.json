@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T19:57:19.207Z",
+  "updatedAt": "2027-01-02T01:15:13.470Z",
   "counts": {
-    "gamepad-overlay": 401,
-    "Stick-Abuse-Limited": 1819,
+    "gamepad-overlay": 402,
+    "Stick-Abuse-Limited": 1828,
     "WarMusic": 11,
     "aimer-sense": 9
   },
-  "total": 2240
+  "total": 2250
 }
